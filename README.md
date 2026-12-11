@@ -1,3 +1,19 @@
+# Halal MeatChain | Blockchain DApp
+
+**Earlier academic and technical portfolio · Asfi Ahmed**
+
+Educational supply-chain traceability prototype using Solidity, Truffle, Ganache and a web interface.
+
+[Smart contract](HalalMeat.sol) · [Package manifest](package.json) · [Web interface](index.html)
+
+[Back to professional portfolio](https://github.com/borobhai047)
+
+> Educational project. Historical setup instructions and dependencies have not been retested; do not treat this as production-ready software.
+
+---
+
+## Original project documentation
+
 
 # Halal-MeatChain-DApp-Using-Solidity-BlockChain-Project-
 
